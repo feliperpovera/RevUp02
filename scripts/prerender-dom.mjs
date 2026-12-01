@@ -24,7 +24,7 @@ const readJson = (file) => JSON.parse(readFileSync(join(root, file), "utf8"));
 const pages = readJson("src/config/pages.json");
 const servicePages = readJson("src/config/service-pages.json");
 const ROUTES = [
-  ...["home", "services", "about", "testimonials"].flatMap((k) => [pages[k].en, pages[k].es]),
+  ...["home", "services", "about", "testimonials", "partners", "process", "strategy", "roas", "blog", "privacy", "cookies", "terms", "accessibility"].flatMap((k) => [pages[k].en, pages[k].es]),
   ...servicePages.map((p) => p.path),
   ...readJson("src/config/blog-posts.json").map((p) => (p.lang === "es" ? `/es/blog/${p.slug}` : `/blog/${p.slug}`)),
 ];
