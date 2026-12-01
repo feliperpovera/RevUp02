@@ -1,4 +1,3 @@
-import servicePages from "@/config/service-pages.json";
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import { Navbar } from "@/components/Navbar";

@@ -5,10 +5,9 @@ import { ArrowUpRight, ChevronDown, Menu } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { useTheme } from "next-themes";
-import servicePages from "@/config/service-pages.json";
 import { alternatePath, listedServices, pagePath, useLang, type PageKey } from "@/config/i18n";
-import revupLogoMain from "@/assets/revup-logo-main.png";
-import revupLogoLight from "@/assets/revup-logo-light.png";
+import revupLogoMain from "@/assets/revup-logo-main.webp";
+import revupLogoLight from "@/assets/revup-logo-light.webp";
 
 const COPY = {
   en: { quote: "Get a Free Quote", allServices: "All services", switchLabel: "Ver en español", openMenu: "Open menu", menu: { partners: "Partners", testimonials: "Testimonials", services: "Services", about: "About", blog: "Blog" } },

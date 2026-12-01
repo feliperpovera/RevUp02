@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Instagram, MessageCircle } from "lucide-react";
-import revupLogoMain from "@/assets/revup-logo-main.png";
+import revupLogoMain from "@/assets/revup-logo-main.webp";
 import { CALENDLY_URL, WHATSAPP_URL, whatsappUrl } from "@/config/links";
 import { localizePath, pagePath, useLang } from "@/config/i18n";
 import { DeviceAsterisk, Reveal } from "@/components/brand/kit";

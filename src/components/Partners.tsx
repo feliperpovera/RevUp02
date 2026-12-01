@@ -1,9 +1,9 @@
 import { Award } from "lucide-react";
 import { Link } from "react-router-dom";
 import { BrandCard, Eyebrow, GiantNumeral, Reveal } from "@/components/brand/kit";
-import googleLogo from "@/assets/google-logo.png";
-import tiktokLogo from "@/assets/tiktok-logo.png";
-import metaLogo from "@/assets/meta-logo-new.png";
+import googleLogo from "@/assets/google-logo.webp";
+import tiktokLogo from "@/assets/tiktok-logo.webp";
+import metaLogo from "@/assets/meta-logo-new.webp";
 import shopifyLogo from "@/assets/shopify-logo.svg";
 import chatgptLogo from "@/assets/chatgpt-logo.svg";
 import { pagePath, useLang } from "@/config/i18n";

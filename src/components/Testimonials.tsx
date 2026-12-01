@@ -6,19 +6,19 @@ import { goToForm } from "@/config/links";
 import { useLang } from "@/config/i18n";
 
 // Import client logos
-import mianLogo from "@/assets/clients/mian-logo.jpg";
-import newlifeLogo from "@/assets/clients/newlife-logo.png";
-import hostuLogo from "@/assets/clients/hostu-logo.jpeg";
-import europeanLogo from "@/assets/clients/european-logo.png";
-import velezLogo from "@/assets/clients/velez-logo.png";
-import intrawestLogo from "@/assets/clients/intrawest-logo.png";
-import monasteryLogo from "@/assets/clients/monastery-logo.png";
-import distrihogarLogo from "@/assets/clients/distrihogar-logo.png";
-import veraLogo from "@/assets/clients/vera-logo.png";
-import hera23Logo from "@/assets/clients/hera23-logo.png";
-import invirtiendoLogo from "@/assets/clients/invirtiendo-logo.png";
-import xpressfoamLogo from "@/assets/clients/xpressfoam-logo.png";
-import maylinLogo from "@/assets/clients/maylin-logo.png";
+import mianLogo from "@/assets/clients/mian-logo.webp";
+import newlifeLogo from "@/assets/clients/newlife-logo.webp";
+import hostuLogo from "@/assets/clients/hostu-logo.webp";
+import europeanLogo from "@/assets/clients/european-logo.webp";
+import velezLogo from "@/assets/clients/velez-logo.webp";
+import intrawestLogo from "@/assets/clients/intrawest-logo.webp";
+import monasteryLogo from "@/assets/clients/monastery-logo.webp";
+import distrihogarLogo from "@/assets/clients/distrihogar-logo.webp";
+import veraLogo from "@/assets/clients/vera-logo.webp";
+import hera23Logo from "@/assets/clients/hera23-logo.webp";
+import invirtiendoLogo from "@/assets/clients/invirtiendo-logo.webp";
+import xpressfoamLogo from "@/assets/clients/xpressfoam-logo.webp";
+import maylinLogo from "@/assets/clients/maylin-logo.webp";
 
 // url: client website; leave out until confirmed.
 // ar: logo width/height (files are trimmed to their content), used to give every logo the same visual weight.

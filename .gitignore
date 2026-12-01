@@ -28,3 +28,4 @@ dist-ssr
 
 # Heavy brand source (kept out of git)
 Brandbook RevUp.pdf
+src/config/content-index.json

@@ -1,7 +1,9 @@
 import { useLocation } from "react-router-dom";
 import pages from "@/config/pages.json";
-import servicePages from "@/config/service-pages.json";
-import blogPosts from "@/config/blog-posts.json";
+import index from "@/config/content-index.json";
+
+const servicePages = index.services;
+const blogPosts = index.posts;
 
 /** English lives at the site root; Spanish under /es with Spanish slugs (see pages.json). */
 export type Lang = "en" | "es";

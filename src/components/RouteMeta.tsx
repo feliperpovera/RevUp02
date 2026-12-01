@@ -1,8 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import seo from "@/config/seo.json";
-import servicePages from "@/config/service-pages.json";
-import blogPosts from "@/config/blog-posts.json";
+import { services as servicePages, posts as blogPosts } from "@/config/content-index.json";
 import { langOf, pagePath, postLang, postPath, serviceLang } from "@/config/i18n";
 
 type RouteSeo = { title: string; description: string; noindex?: boolean; lang?: string };

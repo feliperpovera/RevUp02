@@ -2,9 +2,9 @@ import { Navbar } from "@/components/Navbar";
 import { goToForm } from "@/config/links";
 import { Footer } from "@/components/Footer";
 import { Award, CheckCircle } from "lucide-react";
-import googleLogo from "@/assets/google-logo.png";
-import tiktokLogo from "@/assets/tiktok-logo.png";
-import metaLogo from "@/assets/meta-logo-new.png";
+import googleLogo from "@/assets/google-logo.webp";
+import tiktokLogo from "@/assets/tiktok-logo.webp";
+import metaLogo from "@/assets/meta-logo-new.webp";
 import shopifyLogo from "@/assets/shopify-logo.svg";
 import { useLang } from "@/config/i18n";
 

@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build && node scripts/prerender-meta.mjs && node scripts/prerender-dom.mjs",
+    "dev": "node scripts/content-index.mjs && vite",
+    "build": "node scripts/content-index.mjs && vite build && node scripts/prerender-meta.mjs && node scripts/prerender-dom.mjs",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",

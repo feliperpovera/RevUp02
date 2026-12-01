@@ -5,7 +5,7 @@ import { ArrowLeft, Check, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { trackLead } from "@/config/tracking";
 import { pagePath, useLang } from "@/config/i18n";
-import revupLogoLight from "@/assets/revup-logo-light.png";
+import revupLogoLight from "@/assets/revup-logo-light.webp";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 

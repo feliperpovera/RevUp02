@@ -1,6 +1,5 @@
 import { ShoppingCart, Code, Settings, Zap, Search, ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
-import servicePages from "@/config/service-pages.json";
 import { listedServices, localizePath, pagePath, useLang, type Lang } from "@/config/i18n";
 import { BrandCard, Eyebrow, GiantNumeral, Reveal, SectionHeading } from "@/components/brand/kit";
 
