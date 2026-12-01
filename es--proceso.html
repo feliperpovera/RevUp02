@@ -16,21 +16,27 @@
         gtag('consent', 'default', { ad_storage: ads, ad_user_data: ads, ad_personalization: ads, analytics_storage: analytics });
       })();
     </script>
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-KTBZGJMG');</script>
-    <!-- End Google Tag Manager -->
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17654968145"></script>
+    <!-- Google Tag Manager, Google Ads tag and Clarity: queued now, downloaded on the first
+         interaction or 3.5 s after load, so they don't compete with the first paint.
+         Events pushed before that (dataLayer / clarity queue) are sent once they load. -->
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
       gtag('js', new Date());
-
       gtag('config', 'AW-17654968145');
+      window.clarity = window.clarity || function(){(window.clarity.q = window.clarity.q || []).push(arguments)};
+      (function(){
+        var done = false, evs = ['pointerdown','keydown','touchstart','scroll'];
+        function add(src){ var s = document.createElement('script'); s.async = true; s.src = src; document.head.appendChild(s); }
+        function go(){
+          if (done) return; done = true;
+          evs.forEach(function(e){ removeEventListener(e, go, true); });
+          add('https://www.googletagmanager.com/gtm.js?id=GTM-KTBZGJMG');
+          add('https://www.googletagmanager.com/gtag/js?id=AW-17654968145');
+          add('https://www.clarity.ms/tag/z4a295gt85');
+        }
+        evs.forEach(function(e){ addEventListener(e, go, {capture: true, passive: true, once: true}); });
+        addEventListener('load', function(){ setTimeout(go, 3500); });
+      })();
     </script>
     <meta charset="UTF-8" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -136,17 +142,9 @@
       }
     ]
     </script>
-    <!-- Microsoft Clarity -->
-    <script type="text/javascript">
-        (function(c,l,a,r,i,t,y){
-            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-        })(window, document, "clarity", "script", "z4a295gt85");
-    </script>
-    <script type="module" crossorigin src="/assets/index-TEol7jvu.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/vendor-react-CNrQtLco.js">
-    <link rel="modulepreload" crossorigin href="/assets/vendor-motion-Ch8_SFvj.js">
+    <script type="module" crossorigin src="/assets/index-C_CFagNM.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-Cbq4O-S_.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-motion-AnOa3sSg.js">
     <link rel="stylesheet" crossorigin href="/assets/index-BbLJm2R7.css">
       <link rel="alternate" hreflang="en-US" href="https://revupagencygroup.com/process" />
     <link rel="alternate" hreflang="es-US" href="https://revupagencygroup.com/es/proceso" />
