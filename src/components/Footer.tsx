@@ -163,7 +163,7 @@ export const Footer = () => {
               <button type="button" onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))} className="hover:text-accent">
                 {t.choices}
               </button>
-              <a href="/crm/" rel="nofollow" className="hover:text-accent">
+              <a href="/crm/" className="hover:text-accent">
                 {t.team}
               </a>
             </nav>

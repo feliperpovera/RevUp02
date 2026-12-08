@@ -40,7 +40,6 @@ const serviceJsonLd = (page) => {
         name: page.name,
         itemListElement: page.included.map((i) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: i.title, description: i.text } })),
       },
-      inLanguage: lang === "es" ? "es-US" : "en-US",
     },
     {
       "@context": "https://schema.org",
