@@ -39,12 +39,16 @@ const COPY = {
   },
 };
 
-// Inline internal links in post copy: "[anchor](/path)".
-const LINK = /\[([^\]]+)\]\((\/[^)\s]*)\)/;
+// Inline links in post copy: "[anchor](/path)" or "[anchor](https://…)".
+const LINK = /\[([^\]]+)\]\(((?:\/|https:)[^)\s]*)\)/;
 const withLinks = (text: string) =>
-  text.split(/(\[[^\]]+\]\(\/[^)\s]*\))/).map((part, i) => {
+  text.split(/(\[[^\]]+\]\((?:\/|https:)[^)\s]*\))/).map((part, i) => {
     const m = part.match(LINK);
-    return m ? (
+    return m?.[2].startsWith("https:") ? (
+      <a key={i} href={m[2]} target="_blank" rel="noopener" className="text-performance underline underline-offset-4 hover:text-foreground">
+        {m[1]}
+      </a>
+    ) : m ? (
       <Link key={i} to={m[2]} className="text-performance underline underline-offset-4 hover:text-foreground">
         {m[1]}
       </Link>

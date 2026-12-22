@@ -1,5 +1,61 @@
 [
   {
+    "slug": "shopify-stores-ai-crawlers-study",
+    "alt": "/es/blog/estudio-tiendas-shopify-robots-ia",
+    "title": "Do Shopify Stores Block AI Crawlers? 41 Checked | RevUp",
+    "description": "We checked robots.txt on 41 well-known Shopify stores for 7 AI crawlers. None blocked them, and 31 had an llms.txt file. Method, limits and full list.",
+    "h1": "Do Shopify stores block AI crawlers? We checked 41",
+    "excerpt": "None of the 41 stores fully blocked the seven AI crawlers we looked for in robots.txt, and 31 had an llms.txt file.",
+    "date": "2026-12-22",
+    "readingMinutes": 3,
+    "service": "/shopify-web-development",
+    "sections": [
+      {
+        "h2": "The short answer",
+        "paragraphs": [
+          "No. We read the robots.txt file of 41 well-known Shopify stores on December 22, 2026. None fully blocked any of the seven AI crawlers we looked for. 31 of the 41 (76%) also had an llms.txt file."
+        ]
+      },
+      {
+        "h2": "What we checked",
+        "paragraphs": [
+          "For each store we confirmed that the server answered as Shopify, then read two public files."
+        ],
+        "bullets": [
+          "robots.txt: does it block the whole site for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended, CCBot?",
+          "llms.txt: does the file exist?"
+        ]
+      },
+      {
+        "h2": "What this means for your store",
+        "paragraphs": [
+          "An open robots.txt lets AI assistants read your pages. It does not mean they will recommend you.",
+          "The names matter. OpenAI uses [OAI-SearchBot for ChatGPT search and GPTBot for model training](https://developers.openai.com/api/docs/bots), so you can allow one and block the other. Google-Extended is different: it is [a robots.txt setting, not a separate crawler](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers)."
+        ]
+      },
+      {
+        "h2": "Check yours in one minute",
+        "paragraphs": [
+          "Open yourstore.com/robots.txt in a browser. Look for the crawler names above. A line that says \"Disallow: /\" below one of them blocks the whole site for that crawler. If you want help, see our [Shopify development service](/shopify-web-development)."
+        ]
+      },
+      {
+        "h2": "Limits of this study",
+        "paragraphs": [
+          "We picked the brands by hand, so this is not a sample of all Shopify stores. We started with 180 brand domains. Many did not use Shopify, and Shopify limited our requests on others, so we only counted the 41 we could read in full.",
+          "A store can also block crawlers with a firewall, which robots.txt does not show. Rules that block only some pages, such as the cart, do not count as a block here."
+        ]
+      },
+      {
+        "h2": "Stores included",
+        "paragraphs": [
+          "allbirds.com, aloyoga.com, atlascoffeeclub.com, beardbrand.com, bluettipower.com, brooklinen.com, burrow.com, carawayhome.com, chubbiesshorts.com, colourpop.com, deathwishcoffee.com, dossier.co, drinkolipop.com, drsquatch.com, fashionnova.com, glossier.com, goodr.com, gymshark.com, harrys.com, hellotushy.com, jbhifi.com.au, jeffreestarcosmetics.com, kith.com, kosas.com, kyliecosmetics.com, liquiddeath.com, magicspoon.com, mejuri.com, mvmt.com, nobullproject.com, nomadgoods.com, pelacase.com, puravidabracelets.com, rarebeauty.com, redbullshopus.com, rothys.com, skims.com, stevemadden.com, tentree.com, theouai.com, untuckit.com.",
+          "You can use these figures with credit to RevUp and a link to this page."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "local-seo-for-service-businesses",
     "alt": "/es/blog/seo-local-para-negocios-de-servicios",
     "title": "Local SEO for Service Businesses: Get Found on Google | RevUp",
@@ -359,6 +415,63 @@
         "h2": "Next steps",
         "paragraphs": [
           "A well-managed Google Business Profile, a fast website and targeted local ads work best together: the profile builds trust, the website converts and the ads bring volume when you want to grow faster. If you'd like help optimizing your profile or building the rest of the system, book a free call with RevUp."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "estudio-tiendas-shopify-robots-ia",
+    "alt": "/blog/shopify-stores-ai-crawlers-study",
+    "lang": "es",
+    "title": "¿Las tiendas Shopify bloquean a la IA? Revisamos 41 | RevUp",
+    "description": "Revisamos el robots.txt de 41 tiendas Shopify conocidas para 7 robots de IA. Ninguna los bloqueaba y 31 tenían llms.txt. Método, límites y lista completa.",
+    "h1": "¿Las tiendas Shopify bloquean a los robots de IA? Revisamos 41",
+    "excerpt": "Ninguna de las 41 tiendas bloqueaba por completo a los siete robots de IA que buscamos en robots.txt, y 31 tenían un archivo llms.txt.",
+    "date": "2026-12-22",
+    "readingMinutes": 3,
+    "service": "/shopify-web-development",
+    "sections": [
+      {
+        "h2": "La respuesta corta",
+        "paragraphs": [
+          "No. Leímos el archivo robots.txt de 41 tiendas Shopify conocidas el 22 de diciembre de 2026. Ninguna bloqueaba por completo a los siete robots de IA que buscamos. 31 de las 41 (76 %) también tenían un archivo llms.txt."
+        ]
+      },
+      {
+        "h2": "Qué revisamos",
+        "paragraphs": [
+          "En cada tienda confirmamos que el servidor respondía como Shopify y leímos dos archivos públicos."
+        ],
+        "bullets": [
+          "robots.txt: ¿bloquea todo el sitio para GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended, CCBot?",
+          "llms.txt: ¿existe el archivo?"
+        ]
+      },
+      {
+        "h2": "Qué significa para tu tienda",
+        "paragraphs": [
+          "Un robots.txt abierto deja que los asistentes de IA lean tus páginas. No significa que te vayan a recomendar.",
+          "Los nombres importan. OpenAI usa [OAI-SearchBot para la búsqueda de ChatGPT y GPTBot para entrenar modelos](https://developers.openai.com/api/docs/bots), así que puedes permitir uno y bloquear el otro. Google-Extended es distinto: es [un ajuste de robots.txt, no un robot aparte](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers)."
+        ]
+      },
+      {
+        "h2": "Revisa la tuya en un minuto",
+        "paragraphs": [
+          "Abre tutienda.com/robots.txt en el navegador. Busca los nombres de arriba. Una línea que diga \"Disallow: /\" debajo de uno de ellos bloquea todo el sitio para ese robot. Si quieres ayuda, mira nuestro [servicio de desarrollo en Shopify](/es/desarrollo-shopify)."
+        ]
+      },
+      {
+        "h2": "Límites del estudio",
+        "paragraphs": [
+          "Elegimos las marcas a mano, así que no es una muestra de todas las tiendas Shopify. Partimos de 180 dominios de marcas. Muchos no usaban Shopify y en otros Shopify limitó nuestras consultas, así que solo contamos las 41 que pudimos leer completas.",
+          "Una tienda también puede bloquear robots con un firewall, y eso no se ve en robots.txt. Las reglas que bloquean solo algunas páginas, como el carrito, no cuentan aquí como bloqueo."
+        ]
+      },
+      {
+        "h2": "Tiendas incluidas",
+        "paragraphs": [
+          "allbirds.com, aloyoga.com, atlascoffeeclub.com, beardbrand.com, bluettipower.com, brooklinen.com, burrow.com, carawayhome.com, chubbiesshorts.com, colourpop.com, deathwishcoffee.com, dossier.co, drinkolipop.com, drsquatch.com, fashionnova.com, glossier.com, goodr.com, gymshark.com, harrys.com, hellotushy.com, jbhifi.com.au, jeffreestarcosmetics.com, kith.com, kosas.com, kyliecosmetics.com, liquiddeath.com, magicspoon.com, mejuri.com, mvmt.com, nobullproject.com, nomadgoods.com, pelacase.com, puravidabracelets.com, rarebeauty.com, redbullshopus.com, rothys.com, skims.com, stevemadden.com, tentree.com, theouai.com, untuckit.com.",
+          "Puedes usar estas cifras si citas a RevUp con un enlace a esta página."
         ]
       }
     ]
